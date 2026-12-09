@@ -11,10 +11,10 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
     (`~/AI-Employees`, via Remote Control): yt2agent 1.0.1, mlx-whisper large-v3-turbo, test fetch OK.
   - The iMac's own Python is 3.9.6 (fine for yt2agent). last30days needs 3.12, so it runs in the cloud session.
 - Part 2, step 3: first build, `four-pillars-prequal` (skill), from Brent Daniels' "Prequalify Like A PRO" (1 video, 10 min).
-  `yt2agent check` PASSED (77 citations, 14 quotes verified), cold-tested, drift-reviewed. Not yet installed.
+  `yt2agent check` PASSED (77 citations, 14 quotes verified), cold-tested, drift-reviewed. Installed in the Jarvis repo as a project skill.
 
 ## Employees
 
 | Folder | Role | Teacher | Videos | Status |
 |---|---|---|---|---|
-| `four-pillars-prequal/` | Seller prequalification (acquisitions) | Brent Daniels, Wholesaling Inc | 1 | Built, checked; awaiting install |
+| `four-pillars-prequal/` | Seller prequalification (acquisitions) | Brent Daniels, Wholesaling Inc | 1 | Installed as project skill `.claude/skills/four-pillars-prequal` |
