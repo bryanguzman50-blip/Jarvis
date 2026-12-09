@@ -6,4 +6,7 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
 
 ## Setup log
 - Part 1: Python 3.13.18, git 2.43.0, Claude Code 2.1.340. Done.
-- Part 2: YouTube to Agent 1.0.1 installed, `yt2agent doctor` all ok. Needs YouTube network access to run.
+- Part 2: YouTube to Agent 1.0.1 installed, `yt2agent doctor` all ok.
+  - The cloud container hits YouTube's bot check, so the YouTube work runs on Bryan's iMac
+    (`~/AI-Employees`, via Remote Control): yt2agent 1.0.1, mlx-whisper large-v3-turbo, test fetch OK.
+  - The iMac's own Python is 3.9.6 (fine for yt2agent). last30days needs 3.12, so it runs in the cloud session.
