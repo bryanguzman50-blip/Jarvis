@@ -18,3 +18,9 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
 | Folder | Role | Teacher | Videos | Status |
 |---|---|---|---|---|
 | `four-pillars-prequal/` | Seller prequalification (acquisitions) | Brent Daniels, Wholesaling Inc | 1 | Installed as project skill `.claude/skills/four-pillars-prequal` |
+
+## Part 3 log
+- last30days 4.9.0 installed as a project plugin (`.claude/settings.json`: enabledPlugins + extraKnownMarketplaces).
+- Setup run with browser cookies off. Sources: Reddit, YouTube, Hacker News, Polymarket, GitHub, podcasts.
+- YouTube *search* works from the cloud; only video *downloads* hit the bot check (those run on the iMac).
+- Each new cloud session needs yt-dlp on PATH: `ln -sf ~/.yt2agent/venv/bin/yt-dlp ~/.local/bin/yt-dlp` after installing yt2agent.
