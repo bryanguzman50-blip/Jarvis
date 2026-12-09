@@ -18,6 +18,8 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
 | Folder | Role | Teacher | Videos | Status |
 |---|---|---|---|---|
 | `four-pillars-prequal/` | Seller prequalification (acquisitions) | Brent Daniels, Wholesaling Inc | 1 | Installed as project skill `.claude/skills/four-pillars-prequal` |
+| `acquisitions-employee/` | Acquisitions rep, three modes routed by lead source: Inbound / Cold / Agent | RJ Bates III / Brent Daniels / Jerry Norton | 24 | Installed as project skill `.claude/skills/acquisitions-employee`; real-lead test pending |
+| `offer-maths/` | Quick offer, anchor, dialed-in ARV / repairs / MAO | Jamil Damji, Jerry Norton, Brent Daniels, RJ Bates III | 20 + frames | Built; cold test and drift review in progress |
 
 ## Part 3 log
 - last30days 4.9.0 installed as a project plugin (`.claude/settings.json`: enabledPlugins + extraKnownMarketplaces).
@@ -28,3 +30,15 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
   (an attempt to allow Reddit was rejected by the environment service), so last30days returned thin, off-topic YouTube results.
   Supplemented with a YouTube "this month, by views" search (65 videos) and web search. See `scouting/`.
   Shortlist: RJ Bates III (Seller Call Film Room), Flipping Mastery TV (Watch Me Wholesale), Brent Daniels.
+
+## Part 4 log
+- One acquisitions employee, three teachers, one per lead type (Bryan's design): RJ Bates for distributor/inbound leads,
+  Brent Daniels for cold outreach, Jerry Norton for listed houses via agents. 8 videos each, approved by Bryan.
+- Corpus: 24 videos, 8.7 hours, 92,987 words (auto-captions). Notes by three parallel readers, spot-checked (6 of 6 quotes found).
+- CORE: 17 consensus items counted by teacher; 12 disagreements ruled "by the job" (by mode) or "newest wins", never averaged.
+- `yt2agent check` PASSED: 648 citations, 113 quotes verified, no lifted passages. Cold test found 20 gaps, drift review 7 issues; all fixed or left as named gaps.
+- Built on the iMac, copied here byte-exact (sha256 verified), installed as `.claude/skills/acquisitions-employee`.
+- Offer maths (ARV, repairs, MAO) split into its own build from 20 more videos, plus stills for three on-screen tables.
+  Bryan's hypothesis tested by count: the depth ladder (quick / anchor / dialed-in) holds for all four teachers; "all three accept
+  Jamil Damji's appraisal rules" does not (Norton partly, Brent a parallel tradition, RJ no); "no deep analysis for a first offer"
+  holds for Norton, Brent and RJ.
