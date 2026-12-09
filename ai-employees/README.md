@@ -24,3 +24,7 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
 - Setup run with browser cookies off. Sources: Reddit, YouTube, Hacker News, Polymarket, GitHub, podcasts.
 - YouTube *search* works from the cloud; only video *downloads* hit the bot check (those run on the iMac).
 - Each new cloud session needs yt-dlp on PATH: `ln -sf ~/.yt2agent/venv/bin/yt-dlp ~/.local/bin/yt-dlp` after installing yt2agent.
+- Part 3 scout (2026-12-09), role: acquisitions. Reddit, Hacker News and Polymarket are blocked by the cloud network policy
+  (an attempt to allow Reddit was rejected by the environment service), so last30days returned thin, off-topic YouTube results.
+  Supplemented with a YouTube "this month, by views" search (65 videos) and web search. See `scouting/`.
+  Shortlist: RJ Bates III (Seller Call Film Room), Flipping Mastery TV (Watch Me Wholesale), Brent Daniels.
