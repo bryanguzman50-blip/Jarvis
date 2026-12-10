@@ -19,7 +19,7 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
 |---|---|---|---|---|
 | `four-pillars-prequal/` | Seller prequalification (acquisitions) | Brent Daniels, Wholesaling Inc | 1 | Installed as project skill `.claude/skills/four-pillars-prequal` |
 | `acquisitions-employee/` | Acquisitions rep, three modes routed by lead source: Inbound / Cold / Agent | RJ Bates III / Brent Daniels / Jerry Norton | 24 | Installed as project skill `.claude/skills/acquisitions-employee`; real-lead test pending |
-| `offer-maths/` | Quick offer, anchor, dialed-in ARV / repairs / MAO | Jamil Damji, Jerry Norton, Brent Daniels, RJ Bates III | 20 + frames | Built; cold test and drift review in progress |
+| `offer-maths/` | Quick offer, anchor, dialed-in ARV / repairs / MAO | Jamil Damji, Jerry Norton, Brent Daniels, RJ Bates III | 20 + frames | Installed as project skill `.claude/skills/offer-maths`; real-lead test pending |
 
 ## Part 3 log
 - last30days 4.9.0 installed as a project plugin (`.claude/settings.json`: enabledPlugins + extraKnownMarketplaces).
@@ -42,3 +42,6 @@ One folder per employee: one role, one teacher. Every rule carries a receipt lik
   Bryan's hypothesis tested by count: the depth ladder (quick / anchor / dialed-in) holds for all four teachers; "all three accept
   Jamil Damji's appraisal rules" does not (Norton partly, Brent a parallel tradition, RJ no); "no deep analysis for a first offer"
   holds for Norton, Brent and RJ.
+- Offer maths: `yt2agent check` PASSED, 0 warnings: 669 citations, 47 quotes verified. On-screen tables read from stills
+  (Norton % of ARV by price band, Brent's 2021 and 2022 repair charts). Drift review: nothing that had to change; cold test: 21 gaps,
+  all fixed or left as named gaps. Copied from the iMac byte-exact (sha256 verified), installed as `.claude/skills/offer-maths`.
